@@ -285,7 +285,8 @@ CPU-Scheduling-Algorithms/
 
 These are potential extensions, not features currently implemented in this version.
 
-## 👨‍💻 Connect With Me
+
+## 👨‍💻 About the Developer
 
 I'm interested in Python development, artificial intelligence, machine learning, and computer science projects.
 
