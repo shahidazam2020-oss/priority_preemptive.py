@@ -299,6 +299,8 @@ I'm interested in Python development, artificial intelligence, machine learning,
 
 Let's connect and explore opportunities to learn, collaborate, and build useful technology solutions.
 
+- 🎓 **Degree / Field:** MS in Computer Science (Specialization in Artificial Intelligence)
+
 <p align="center">
   <a href="https://github.com/shahidazam2020-oss">
     <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
