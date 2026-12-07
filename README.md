@@ -291,6 +291,8 @@ These are potential extensions, not features currently implemented in this versi
 <div align="center">
 
 # Shahid Azam
+**Computer Science | Artificial Intelligence | Database Projects**
+
 I'm interested in Python development, artificial intelligence, machine learning, and computer science projects.
 
 Let's connect and explore opportunities to learn, collaborate, and build useful technology solutions.
