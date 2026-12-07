@@ -308,6 +308,8 @@ Let's connect and explore opportunities to learn, collaborate, and build useful 
 ### 🔬 Research Interests
 📊 Data Analysis  • 🔬 Research • 🤖 Machine Learning  • 🔐 Cybersecurity • 🌐 IoT
 
+`Artificial Intelligence
+
 ---
 <p align="center">
   <a href="https://github.com/shahidazam2020-oss">
