@@ -288,6 +288,8 @@ These are potential extensions, not features currently implemented in this versi
 
 ## 👨‍💻 About the Developer
 
+<div align="center">
+
 I'm interested in Python development, artificial intelligence, machine learning, and computer science projects.
 
 Let's connect and explore opportunities to learn, collaborate, and build useful technology solutions.
