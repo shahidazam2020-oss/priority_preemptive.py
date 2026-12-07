@@ -293,6 +293,8 @@ These are potential extensions, not features currently implemented in this versi
 # Shahid Azam
 **Computer Science | Artificial Intelligence | Database Projects**
 
+I am a Computer Science graduate with an interest in Artificial Intelligence, Machine Learning, Python development, and practical software projects.
+
 I'm interested in Python development, artificial intelligence, machine learning, and computer science projects.
 
 Let's connect and explore opportunities to learn, collaborate, and build useful technology solutions.
