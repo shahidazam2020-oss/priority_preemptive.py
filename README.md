@@ -306,7 +306,7 @@ Let's connect and explore opportunities to learn, collaborate, and build useful 
 - <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="18" height="18" valign="middle" /> WhatsApp: <a href="https://wa.me/+923412772594" target="_blank">Chat on WhatsApp</a>
 
 ### 🔬 Research Interests
-📊 Data Analysis  • 🔬 Research
+📊 Data Analysis  • 🔬 Research • 🤖 Machine Learning 
 
 ---
 <p align="center">
