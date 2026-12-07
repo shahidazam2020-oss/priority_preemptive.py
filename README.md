@@ -308,7 +308,7 @@ Let's connect and explore opportunities to learn, collaborate, and build useful 
 ### 🔬 Research Interests
 📊 Data Analysis  • 🔬 Research • 🤖 Machine Learning  • 🔐 Cybersecurity • 🌐 IoT
 
-`Artificial Intelligence
+`Artificial Intelligence` · `Machine Learning`
 
 ---
 <p align="center">
