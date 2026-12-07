@@ -301,6 +301,7 @@ Let's connect and explore opportunities to learn, collaborate, and build useful 
 
 - 🎓 **Degree / Field:** MS in Computer Science (Specialization in Artificial Intelligence)
 - 🏆 **Achievements:** Designed and executed 30+ machine learning and data visualization projects delivering actionable insights
+- 🎯 **Focus Areas:** Data Visualization, AI/ML, Big Data Mining
 
 <p align="center">
   <a href="https://github.com/shahidazam2020-oss">
