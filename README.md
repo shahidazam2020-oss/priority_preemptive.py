@@ -177,7 +177,7 @@
 
 **P2 has the highest priority because its priority number is the smallest.**
 
-Therefore, when these processes are available, P2 is selected first.
+**Therefore, when these processes are available, P2 is selected first.**
 
 ## Preemptive vs. Non-Preemptive Scheduling
 
