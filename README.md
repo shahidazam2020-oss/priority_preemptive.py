@@ -84,7 +84,7 @@
 
 **The algorithm assigns a priority value to each process and selects the highest-priority available process for CPU execution.**
 
-Unlike non-preemptive scheduling, a currently running process can be interrupted when a higher-priority process becomes available.
+**Unlike non-preemptive scheduling, a currently running process can be interrupted when a higher-priority process becomes available.**
 
 This project demonstrates how an operating system manages processes according to their priorities and calculates important scheduling performance metrics.
 
