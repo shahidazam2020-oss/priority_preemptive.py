@@ -86,7 +86,7 @@
 
 **Unlike non-preemptive scheduling, a currently running process can be interrupted when a higher-priority process becomes available.**
 
-This project demonstrates how an operating system manages processes according to their priorities and calculates important scheduling performance metrics.
+**This project demonstrates how an operating system manages processes according to their priorities and calculates important scheduling performance metrics.**
 
 The implementation uses a predefined dataset containing five processes and simulates their execution using Python.
 
