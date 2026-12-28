@@ -107,7 +107,7 @@
 
 ## 🎯 Project Vision
 
-To demonstrate CPU scheduling concepts through a practical Python implementation and understand how operating systems allocate CPU execution time among processes with different priorities.
+**To demonstrate CPU scheduling concepts through a practical Python implementation and understand how operating systems allocate CPU execution time among processes with different priorities.**
 
 ---
 
