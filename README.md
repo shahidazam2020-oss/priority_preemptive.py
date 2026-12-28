@@ -339,7 +339,7 @@ flowchart TD
 
 # 📊 Performance Metrics
 
-The program calculates three important process scheduling metrics and two average performance values.
+**The program calculates three important process scheduling metrics and two average performance values.**
 
 ## 1. Completion Time (CT)
 
