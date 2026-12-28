@@ -155,7 +155,7 @@
 
 ## Priority Convention
 
-In this implementation:
+**In this implementation:**
 
 **Lower priority number = Higher priority.**
 
