@@ -195,7 +195,7 @@ This repository implements **Preemptive Priority Scheduling**.
 
 # ⚙️ Algorithm
 
-The program simulates CPU scheduling using a time-based approach.
+**The program simulates CPU scheduling using a time-based approach.**
 
 ## Algorithm Steps
 
