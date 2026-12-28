@@ -149,7 +149,7 @@
 
 # 🧠 Understanding Priority Scheduling
 
-Priority Scheduling is a CPU scheduling technique in which every process is assigned a priority.
+**Priority Scheduling is a CPU scheduling technique in which every process is assigned a priority.**
 
 The CPU selects the highest-priority process among the processes that have arrived and are waiting for execution.
 
