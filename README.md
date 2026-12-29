@@ -500,7 +500,7 @@ Average Turnaround Time = 15.6
 
 # 🏗️ Algorithm Architecture
 
-The implementation uses Python lists and dictionaries to maintain process information and scheduling state.
+**The implementation uses Python lists and dictionaries to maintain process information and scheduling state.**
 
 ## Main Data Structures
 
