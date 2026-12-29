@@ -561,7 +561,7 @@ flowchart TD
 
 ## Dependencies
 
-This project uses Python's built-in functionality.
+**This project uses Python's built-in functionality.**
 
 No external Python packages are required.
 
