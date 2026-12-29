@@ -563,7 +563,7 @@ flowchart TD
 
 **This project uses Python's built-in functionality.**
 
-No external Python packages are required.
+**No external Python packages are required.**
 
 ---
 
