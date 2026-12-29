@@ -431,7 +431,7 @@ Average TAT = Sum of Turnaround Times / Number of Processes
 
 # 📈 Sample Results
 
-The following results are calculated from the predefined dataset and the implemented scheduling logic.
+**The following results are calculated from the predefined dataset and the implemented scheduling logic.**
 
 | PID | AT | BT | Priority | CT | TAT | WT |
 |---|---:|---:|---:|---:|---:|---:|
