@@ -405,7 +405,7 @@ Average TAT = Sum of Turnaround Times / Number of Processes
 
 # 🧪 Input Dataset
 
-The program currently uses the following predefined dataset.
+**The program currently uses the following predefined dataset.**
 
 | PID | Arrival Time (AT) | Burst Time (BT) | Priority |
 |---|---:|---:|---:|
