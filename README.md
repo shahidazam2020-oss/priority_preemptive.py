@@ -694,7 +694,7 @@ remaining = [p["burst"] for p in processes]
 
 ## 3. Process Selection
 
-The algorithm checks whether a process has arrived and still has remaining execution time.
+**The algorithm checks whether a process has arrived and still has remaining execution time.**
 
 ```python
 if processes[i]["arrival"] <= time and remaining[i] > 0:
