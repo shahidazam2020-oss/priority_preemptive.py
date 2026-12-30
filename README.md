@@ -700,7 +700,7 @@ remaining = [p["burst"] for p in processes]
 if processes[i]["arrival"] <= time and remaining[i] > 0:
 ```
 
-It then selects the process with the smallest priority number.
+**It then selects the process with the smallest priority number.**
 
 ```python
 if processes[i]["priority"] < highest_priority:
