@@ -686,7 +686,7 @@ processes = [
 
 ## 2. Remaining Burst Time
 
-The program initializes the remaining execution time for every process.
+**The program initializes the remaining execution time for every process.**
 
 ```python
 remaining = [p["burst"] for p in processes]
