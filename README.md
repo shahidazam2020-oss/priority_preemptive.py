@@ -469,7 +469,7 @@ The following Gantt chart represents the execution order.
 
 # 🖥️ Program Output
 
-The program displays a process scheduling table containing:
+**The program displays a process scheduling table containing:**
 
 - Process ID.
 - Arrival Time.
