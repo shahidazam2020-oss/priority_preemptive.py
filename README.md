@@ -450,7 +450,7 @@ Average TAT = Sum of Turnaround Times / Number of Processes
 
 ## Execution Timeline
 
-The following Gantt chart represents the execution order.
+**The following Gantt chart represents the execution order.**
 
 ```text
 0     2     7       15       23    26   27
