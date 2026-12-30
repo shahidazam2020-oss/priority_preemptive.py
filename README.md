@@ -721,7 +721,7 @@ time += 1
 
 ## 5. Completion Time
 
-When the remaining burst time reaches zero:
+**When the remaining burst time reaches zero:**
 
 ```python
 completion[current] = time
