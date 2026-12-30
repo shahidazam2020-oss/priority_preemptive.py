@@ -768,7 +768,7 @@ The following test scenarios are recommended for evaluating the algorithm.
 | TC07 | Multiple processes | All processes complete |
 | TC08 | Zero burst time | Requires additional input handling |
 
-*These are recommended test scenarios; automated test files are not currently included in the repository.*
+**These are recommended test scenarios; automated test files are not currently included in the repository.**
 
 ---
 
