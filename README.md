@@ -672,7 +672,7 @@ python priority_preemptive.py
 
 ## 1. Process Dataset
 
-The program stores process information using Python dictionaries.
+**The program stores process information using Python dictionaries.**
 
 ```python
 processes = [
