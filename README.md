@@ -825,7 +825,7 @@ flowchart TD
     A --> B --> C --> D --> E --> F --> G --> H
 ```
 
-*These are proposed improvements, not currently implemented features.*
+**These are proposed improvements, not currently implemented features.**
 
 ---
 
