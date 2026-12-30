@@ -790,7 +790,7 @@ The following test scenarios are recommended for evaluating the algorithm.
 
 # 🚀 Future Improvements
 
-The following enhancements could extend the project.
+**The following enhancements could extend the project.**
 
 ## Proposed Development Roadmap
 
