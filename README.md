@@ -896,7 +896,7 @@ git push origin feature/scheduling-improvement
 
 **If you intend to distribute the project for public reuse, consider adding an appropriate license.**
 
-Until a license is provided, permission should not be assumed for redistribution or modification.
+**Until a license is provided, permission should not be assumed for redistribution or modification.**
 
 ---
 
