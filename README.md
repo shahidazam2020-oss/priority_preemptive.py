@@ -664,7 +664,7 @@ python priority_preemptive.py
 
 ## Expected Result
 
-The program executes the predefined process dataset and displays the scheduling table and average performance metrics.
+**The program executes the predefined process dataset and displays the scheduling table and average performance metrics.**
 
 ---
 
