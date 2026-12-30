@@ -894,7 +894,7 @@ git push origin feature/scheduling-improvement
 
 **No formal open-source license is currently specified in this repository.**
 
-If you intend to distribute the project for public reuse, consider adding an appropriate license.
+**If you intend to distribute the project for public reuse, consider adding an appropriate license.**
 
 Until a license is provided, permission should not be assumed for redistribution or modification.
 
