@@ -892,7 +892,7 @@ git push origin feature/scheduling-improvement
 
 # 📜 License
 
-No formal open-source license is currently specified in this repository.
+**No formal open-source license is currently specified in this repository.**
 
 If you intend to distribute the project for public reuse, consider adding an appropriate license.
 
