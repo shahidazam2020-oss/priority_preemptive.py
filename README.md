@@ -958,7 +958,7 @@ This project represents my practical work in Operating Systems and Python-based 
 
 # ⭐ Support This Project
 
-If you find this project useful:
+**If you find this project useful:**
 
 - ⭐ Star this repository.
 - 🍴 Fork the project.
