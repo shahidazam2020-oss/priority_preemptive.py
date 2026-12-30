@@ -966,7 +966,7 @@ This project represents my practical work in Operating Systems and Python-based 
 - 🤝 Contribute improvements.
 - 🔗 Share it with the developer community.
 
-Your support and feedback are appreciated!
+**Your support and feedback are appreciated!**
 
 ---
 
