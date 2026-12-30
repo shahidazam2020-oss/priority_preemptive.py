@@ -717,7 +717,7 @@ remaining[current] -= 1
 time += 1
 ```
 
-This allows the algorithm to reconsider process priorities at each time unit.
+**This allows the algorithm to reconsider process priorities at each time unit.**
 
 ## 5. Completion Time
 
