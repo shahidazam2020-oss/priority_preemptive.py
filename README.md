@@ -710,7 +710,7 @@ if processes[i]["priority"] < highest_priority:
 
 ## 4. CPU Execution
 
-The selected process executes for one time unit.
+**The selected process executes for one time unit.**
 
 ```python
 remaining[current] -= 1
