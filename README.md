@@ -831,7 +831,7 @@ flowchart TD
 
 # 📚 Learning Outcomes
 
-This project provides practical exposure to important computer science concepts.
+**This project provides practical exposure to important computer science concepts.**
 
 ## Operating Systems
 
