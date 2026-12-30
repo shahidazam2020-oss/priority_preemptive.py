@@ -481,7 +481,7 @@ Average TAT = Sum of Turnaround Times / Number of Processes
 - Average Waiting Time.
 - Average Turnaround Time.
 
-Example output format:
+**Example output format:**
 
 ```text
 PID     AT      BT      PR      CT      TAT     WT
