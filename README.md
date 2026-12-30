@@ -755,7 +755,7 @@ Average_TAT = total_tat / n
 
 # 🧪 Testing and Validation
 
-The following test scenarios are recommended for evaluating the algorithm.
+**The following test scenarios are recommended for evaluating the algorithm.**
 
 | Test Case | Scenario | Expected Behavior |
 |---|---|---|
