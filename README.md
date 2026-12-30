@@ -628,7 +628,7 @@ cd priority_preemptive.py
 
 # 🚀 How to Run
 
-The Python filename contains a space, so quotation marks are required.
+**The Python filename contains a space, so quotation marks are required.**
 
 ## Windows
 
